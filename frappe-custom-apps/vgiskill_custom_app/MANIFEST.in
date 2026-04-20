@@ -1,1 +1,3 @@
 recursive-include vgiskill_custom_app *.py
+recursive-include vgiskill_custom_app/public *
+include vgiskill_custom_app/patches.txt

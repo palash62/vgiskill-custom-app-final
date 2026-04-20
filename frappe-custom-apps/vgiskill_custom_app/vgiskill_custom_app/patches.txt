@@ -1,0 +1,1 @@
+vgiskill_custom_app.patches.v1_0.make_job_opportunity_company_fields_optional
